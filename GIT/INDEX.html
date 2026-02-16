@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Generation</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #000;
+  color: #fff;
+}
+
+.container {
+  width: 1440px;
+  margin: 0 auto;
+  padding: 120px 120px;
+}
+
+/* TOP CARDS */
+
+.top-cards {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 160px;
+}
+
+.big-card {
+  width: 420px;
+  height: 580px;
+  background: linear-gradient(145deg, #111, #1a1a1a);
+  border-radius: 20px;
+  padding: 40px;
+  position: relative;
+  box-shadow: 0 0 40px rgba(0,0,0,0.6);
+  transition: 0.3s;
+}
+
+.big-card:hover {
+  transform: translateY(-8px);
+}
+
+.card-label {
+  font-size: 14px;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.big-card h2 {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 20px;
+}
+
+.big-card p {
+  font-size: 14px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+.card-image {
+  position: absolute;
+  bottom: 40px;
+  left: 40px;
+  right: 40px;
+  height: 120px;
+  border-radius: 12px;
+  border: 1px solid #00ff88;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #00ff88;
+  font-size: 14px;
+}
+
+/* UNDER THE HOOD */
+
+.section-title {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 60px;
+}
+
+/* FEATURE GRID */
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  background: #111;
+  padding: 24px;
+  border-radius: 14px;
+  border: 1px solid #222;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  border-color: #00ff88;
+  transform: translateY(-5px);
+}
+
+.feature-card h4 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 13px;
+  color: #aaa;
+  line-height: 1.6;
+}
+
+/* Responsive */
+
+@media (max-width: 1440px) {
+  .container {
+    width: 100%;
+    padding: 80px 40px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .top-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+  <div class="top-cards">
+    <div class="big-card">
+      <div class="card-label">Experience</div>
+      <h2>Stop clicking and start scrolling any screen and any content with zero detours.</h2>
+      <p>Present hands-off, remote or in <br> person. No broken flows, video <br> placeholders and missing assets.</p>
+      <img  style="margin-top: 70px;" src="./Frame (20).png" alt="">
+    </div>
+
+    <div class="big-card">
+      <div class="card-label">Management</div>
+      <h2>Ultimate control. Manage, control access and analyse your decks in real-time.</h2>
+      <p>Quickly gain insights and stay up to <br> date with decks that are shared <br> outside of your company.</p>
+      <img  style="width: 300px; margin-top: 100px;"  src="./Group (7).png" alt="">
+    </div>
+  </div>
+
+  <div class="section-title">Under the hood ⚡️</div>
+  <div class="section-subtitle">Made for speed and zero bottlenecks.</div>
+
+  <div class="features">
+    <div class="feature-card">
+        <img src="./Frame (21).png" alt="">
+      <h4>Identities</h4>
+      <p>Keep your identity consistent and your resources in sync.</p>
+    </div>
+
+    <div class="feature-card">
+        <img src="./home (1).png" alt="">
+      <h4>Blocks</h4>
+      <p>Create and save custom slide layouts with easy drag & drop tools.</p>
+    </div>
+
+    <div class="feature-card">
+        <img src="./home (2).png" alt="">
+      <h4>Layouts</h4>
+      <p>Design flexible layouts for any device and every screen.</p>
+    </div>
+
+    <div class="feature-card">
+        <img src="./home (3).png" alt="">
+      <h4>Controls</h4>
+      <p>Simply manage your team, workspace and integrations.</p>
+    </div><div class="feature-card">
+        <img src="./home (4).png" alt="">
+      <h4>Assets</h4>
+      <p>Use the smart asset library to manage your content with ease.</p>
+    </div>
+
+    <div class="feature-card">
+        <img src="./home (5).png" alt="">
+      <h4>Collaboration</h4>
+      <p>Edit with your team in real-time or invite view only guests.</p>
+    </div>
+
+    <div class="feature-card">
+        <img src="./home.png" alt="">
+      <h4>Merge</h4>
+      <p>Import your slides dynamically from other decks for rapid creation.</p>
+    </div>
+
+    <div class="feature-card">
+        <img src="./Frame (22).png" alt="">
+      <h4>Insights</h4>
+      <p>Get real-time analytics about your presentation decks.</p>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
